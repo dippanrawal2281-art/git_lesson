@@ -1,5 +1,5 @@
 #include<stdio.h>
-int main()
+void main()
 {
     int i,n;
     printf("Enter the number:");
@@ -8,5 +8,5 @@ int main()
     {
         scanf("%d",i);
     }
-    return 0;
+    
 }
